@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sudoku Solver</title>
+  <link rel="stylesheet" href="sudoku.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Sudoku Solver</h1>
+    <div class="toolbar" id="size-controls">
+      <label>Size N: 
+        <input type="number" id="input-n" min="1" max="16" value="9" placeholder="9" />
+      </label>
+      <label>Box Rows: 
+        <input type="number" id="input-boxr" min="1" max="16" value="3" placeholder="3" />
+      </label>
+      <label>Box Cols: 
+        <input type="number" id="input-boxc" min="1" max="16" value="3" placeholder="3" />
+      </label>
+      <button id="btn-apply-size">
+        <span>Apply</span>
+      </button>
+    </div>
+    <br>
+    <div class="grid" id="grid"></div>
+    <div class="toolbar">
+      <button class="primary" id="btn-solve">
+        <span class="btn-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false"><path d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+        </span>
+        <span>Solve</span>
+      </button>
+      <button id="btn-clear">
+        <span class="btn-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false"><path d="M16 9v10H8V9h8m-1.5-6h-5l-1 1H5v2h14V4h-3.5l-1-1z"/></svg>
+        </span>
+        <span>Clear</span>
+      </button>
+    </div>
+
+    <div class="legend">
+      <div><strong>Tab/Arrows</strong> move</div>
+      <div><strong>Digits</strong> 1–9, A–Z</div>
+      <div><strong>0/Del</strong> clears</div>
+    </div>
+
+    <div class="status" id="status"></div>
+  </div>
+
+<script src="sudoku.js" defer></script>
+</body>
+</html>
